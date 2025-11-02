@@ -1,0 +1,137 @@
+body{
+		font-family: Arial, Helvetica, sans-serif;
+		background: #fff;
+		margin: 0;
+		padding: 0;
+		color: #222;
+}
+
+
+
+.container{
+		max-width: 900px;
+		margin: 24px auto;
+		padding: 18px;
+		background: #fff;
+		border-radius: 8px;
+}
+
+
+
+
+
+.container{
+	max-width: 900px;
+	margin: 24px auto;
+	padding: 18px;
+	background: #fff;
+	border-radius: 8px;
+}
+
+
+header{
+
+  display: flex;
+	}
+
+
+	.container{
+		max-width: 900px;
+		margin: 24px auto;
+		padding: 18px;
+		background: #fff;
+		border-radius: 8px;
+	}
+
+
+	header{
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		margin-bottom: 16px;
+	}
+
+
+	h1{
+		margin: 0;
+		font-size: 1.4rem;
+		color: #222;
+	}
+
+
+	.botao{
+		display: inline-block;
+		padding: 8px 12px;
+		background: #ff8800;
+		color: #fff;
+		text-decoration: none;
+		border-radius: 6px;
+	}
+
+
+	.botao.p{
+		padding: 6px 8px;
+		font-size: 0.9rem;
+		background: #ff8800;
+		color: #fff;
+	}
+
+
+
+	table{
+		width: 100%;
+		border-collapse: collapse;
+	}
+
+
+	th, td{
+		text-align: left;
+		padding: 10px;
+		border-bottom: 1px solid;
+		vertical-align: top;
+	}
+
+
+	th{
+		background:  #fff;
+		color: #444;
+	}
+
+
+	form.inline{
+		display: inline-block;
+		margin: 0;
+	}
+
+
+	label{
+		display: block;
+		margin-bottom: 8px;
+	}
+
+
+
+	input[type="text"], textarea{
+		width: 100%;
+		padding: 8px;
+		border: 1px solid;
+		border-radius: 6px;
+		box-sizing: border-box;
+	}
+
+
+
+	textarea{
+		min-height: 100px;
+	}
+
+  
+	.erros{
+		background: #fff0e6;
+		color: #a33;
+		padding: 8px;
+		border-radius: 6px;
+		margin-bottom: 12px;
+	}
+
+
